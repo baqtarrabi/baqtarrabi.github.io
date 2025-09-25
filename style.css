@@ -1,0 +1,144 @@
+body {
+    background-color: #f8f9da;
+     font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+#wrapper {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    margin: 0 auto;
+    height: auto; 
+    color: #333333; 
+    
+}
+
+
+#header {
+      background-color: #7c0013;
+    width: 100%;
+    height: 50px;
+    border: solid #333333 thick;
+    border-bottom: solid #333333 10px;
+    border-top: solid #333333 10px;
+    text-align: center;
+}
+
+.profile-pic {
+    float: right;
+    width: 140px;
+    height: auto;
+    margin: 0 15px 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    
+}
+a.button {
+    padding: 5px;
+    display: inline-block;
+    vertical-align: middle;
+    border: 0 solid black; 
+    border-radius: 6px;
+    font-size: 15px;
+    color: black;
+    background-color: azure;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#content {
+    float: left;  
+    width: 100%;
+}
+
+#pageContent {
+    float: none;
+    color: black;
+    line-height: 1;
+    width: 100%;
+    padding-left: 7px;
+    height: auto; 
+}
+
+#pageContent h2 {
+    color: #7c0013;
+    padding-bottom: 0;
+    border-bottom: 5px solid #7c0013;
+    margin-top: 50px;
+    margin-bottom: 9px;
+    font-size: 50px;
+    padding-right: 10px;
+}
+
+#pageContent h3 {
+    color: #333333;
+    margin: 15px;
+    font-size: 20px;
+}
+
+#pageContent p {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+#pageContent ul {
+    list-style: disc;
+    margin: 15px;
+}
+
+#pageContent li {
+    font-size: 17px;
+    display: flow-root;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    padding-bottom: 10px;
+}
+
+#pageContent img {
+    float: left;
+    width: 150px; 
+    max-width: 150px;
+    margin: 0 0 10px 15px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 5px solid #7c0013;
+}
+
+#leftEdge {
+    float: left;
+    border-left: solid black thin;
+    background: #7c0013;
+    width: 1%;
+    height: auto; 
+    min-height: 100%;
+}
+
+#rightEdge {
+    float: right;
+    border-left: solid black thin;
+    background: #7c0013;
+    width: 1%;
+    height: auto; 
+    min-height: 100%;
+}
+
+#footer {
+    width: 100.8%;
+    text-align: center;
+    float: left;
+    font-size: 12px;
+    font-style: italic;
+    background: black;
+    border: solid black thin;
+    border-top: none;
+}
+
+#footer p {
+    padding-left: 10px;
+    color: aliceblue
+    
+}
+
+#menu img {
+    margin-left: 18px;
+    width: 90%;
+    margin-top: 20px;
+}
